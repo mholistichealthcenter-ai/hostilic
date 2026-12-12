@@ -97,7 +97,7 @@ const galleryFolders: GalleryFolder[] = [
     descriptionKey: "activism16Desc",
     folderPath: "16 JOURS DACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE",
     category: "evenements",
-    count: 24,
+    count: 37,
     thumbnail: "/gallery/16 JOURS DACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE/2.jpg"
   },
   {
@@ -214,29 +214,17 @@ export default function GalleryPage() {
 
   const getImageExtension = (folderPath: string, imageNumber: number): string => {
     let ext = "jpg"
-    
-    // CAMPAGNE DE SANTE HOLISTIQUE
-    if (folderPath === "CAMPAGNE DE SANTE HOLISTIQUE") {
-      if ([9, 11, 16, 17, 18, 20, 24].includes(imageNumber)) ext = "png"
-    } 
-    // JOURNEE INTERNATIONALE DE LA FEMME
-    else if (folderPath === "JOURNEE INTERNATIONALE DE LA FEMME") {
-      if ([8, 9].includes(imageNumber)) ext = "png"
-    }
-    // M2HC A L'ETRANGER
-    else if (folderPath === "M2HC A L'ETRANGER") {
-      if (imageNumber === 4) ext = "png"
-    }
-    // M2HC A L'OCCASION DE LA JOURNEE DE LA FEMME AFRICAINE
-    else if (folderPath === "M2HC A L'OCCASION DE LA JOURNEE DE LA FEMME AFRICAINE") {
+
+    // JOURNEE DE LA FEMME AFRICAINE
+    if (folderPath === "JOURNEE DE LA FEMME AFRICAINE") {
       if (imageNumber === 2) ext = "png"
     }
-    // M2HC A L'OCCASION DE LA JOURNÉE INTERNATIONALE DE LA FAMILLE
-    else if (folderPath === "M2HC A L'OCCASION DE LA JOURNÉE INTERNATIONALE DE LA FAMILLE") {
-      if ([2, 3, 4, 5, 7].includes(imageNumber)) ext = "png"
+    // JOURNÉE INTERNATIONALE DE LA FAMILLE
+    else if (folderPath === "JOURNÉE INTERNATIONALE DE LA FAMILLE") {
+      if ([2, 3, 4, 5].includes(imageNumber)) ext = "png"
     }
-    // M2HC A L'OCCASION DES 16 JOURS D'ACTIVISME
-    else if (folderPath === "M2HC A L'OCCASION DES 16 JOURS D'ACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE") {
+    // 16 JOURS D'ACTIVISME
+    else if (folderPath === "16 JOURS DACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE") {
       if (imageNumber === 1) ext = "png"
     }
     // M2HC ET LES INSTITUTIONS
