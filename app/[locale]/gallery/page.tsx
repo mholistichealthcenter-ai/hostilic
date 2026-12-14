@@ -97,7 +97,7 @@ const galleryFolders: GalleryFolder[] = [
     descriptionKey: "activism16Desc",
     folderPath: "16 JOURS DACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE",
     category: "evenements",
-    count: 37,
+    count: 42,
     thumbnail: "/gallery/16 JOURS DACTIVISME CONTRE LES VIOLENCES BASEES SUR LE GENRE/2.jpg"
   },
   {
